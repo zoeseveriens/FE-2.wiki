@@ -38,8 +38,19 @@ Bovenstaande code in de browser geeft het window object terug. Dit komt doordat 
 
 ***
 
-
 ### Function execution context
+Elke keer wanneer een functie wordt aangeroepen, wordt er een hele nieuwe Function Execution Context gemaakt voor die functie. Elke functie heeft zijn eigen execution context.
+``` javascript
+var person = {
+  firstName: "Zoë",
+  lastName : "Severiens",
+  fullName : function() {
+    return this.firstName + " " + this.lastName;
+  }
+};
+//returned Zoë Severiens
+```
+`this` verwijst naar het **owner** object, dat is in het voorbeeld hierboven **person**. `this.firstName` is de `firstName` property van `this`. 
 
 ***
 
@@ -56,3 +67,7 @@ _https://www.javascripttutorial.net/javascript-execution-context/_
 _http://tramaine.me/blog/javascript-variables-and-functions-are-hoisted-prior-to-execution#:~:text=The%20Execution%20Context,and%20functions%20into%20memory%20space._
 
 _https://codeburst.io/js-demystified-04-execution-context-97dea52c8ac6_
+
+_https://blog.bitsrc.io/understanding-execution-context-and-execution-stack-in-javascript-1c9ea8642dd0_
+
+_https://www.w3schools.com/js/js_this.asp#:~:text=In%20a%20function%2C%20this%20refers,refer%20this%20to%20any%20object._
