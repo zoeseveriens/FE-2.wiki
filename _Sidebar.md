@@ -4,4 +4,5 @@
 * [Eloquent JavaScript Chapters](https://github.com/zoeseveriens/FE-2/wiki/Eloquent-JavaScript-Chapters)   
 * [Scopes & Closures](https://github.com/zoeseveriens/FE-2/wiki/Scopes-&-Closures)
 * [Hoisting](https://github.com/zoeseveriens/FE-2/wiki/Hoisting)
+* [Context](https://github.com/zoeseveriens/FE-2/wiki/Context)
 * [Assessment 2](https://github.com/zoeseveriens/FE-Assessment-2)
