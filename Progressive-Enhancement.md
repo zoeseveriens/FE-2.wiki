@@ -15,12 +15,12 @@ De progressive enhancement strategie bevat de volgende principes:
 ## Progressive enhancement in mijn project
 
 ### HTML
-<img src="https://github.com/zoeseveriens/FE-2/blob/master/wiki_img/html.png" width="300">
+<img src="https://github.com/zoeseveriens/FE-2/blob/master/wiki_img/html.png" width="250">
 
 ### CSS
-<img src="https://github.com/zoeseveriens/FE-2/blob/master/wiki_img/css.png" width="300">
+<img src="https://github.com/zoeseveriens/FE-2/blob/master/wiki_img/css.png" width="250">
 
 ### JavaScript
-<img src="https://github.com/zoeseveriens/FE-2/blob/master/wiki_img/js.png" width="300">
+<img src="https://github.com/zoeseveriens/FE-2/blob/master/wiki_img/js.png" width="250">
 
 Dubey, P. (2018, 26 november). What is Progressive Enhancement, and why it matters. Geraadpleegd op 7 mei 2020, van https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
